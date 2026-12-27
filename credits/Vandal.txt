@@ -1,0 +1,8 @@
+Vandal
+Gleb (https://sketchfab.com/Gleb_Nalivkin)
+https://sketchfab.com/3d-models/vandal-64753b3e223546fd9415f0a5285b83f4
+CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+Автор и условия использования указаны по метаданным предоставленной модели.
+Настроены оси, масштаб, текстуры и освещение. Магазин и затвор подготовлены для игровой анимации.
+Изменения внесены для RIFT DUEL 3.0.

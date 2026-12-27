@@ -1,0 +1,8 @@
+Bind Full Map
+SmrutiRanjan (https://sketchfab.com/SmrutiRanjan)
+https://sketchfab.com/3d-models/bind-full-map-bcbe551dfd3f49b58fd871664efc5e03
+CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+Автор и условия использования указаны по метаданным предоставленной модели.
+Геометрия сжата и разбита на участки. Подготовлены материалы, атлас, затенение, коллизии, пути бота и мини-карта.
+Изменения внесены для RIFT DUEL 3.0.

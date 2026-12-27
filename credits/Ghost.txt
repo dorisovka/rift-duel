@@ -1,0 +1,8 @@
+Hush Ghost - Valorant
+Jp André (https://sketchfab.com/JpAndre)
+https://sketchfab.com/3d-models/hush-ghost-valorant-83057f92de2d4de4b5336cffa6e7b622
+CC-BY-NC-4.0 (https://creativecommons.org/licenses/by-nc/4.0/)
+
+Автор и условия использования указаны по метаданным предоставленной модели.
+Адаптированы оси, масштаб, материалы и текстуры. Выделены подвижные детали, добавлены анимации оружия.
+Изменения внесены для RIFT DUEL 3.0.

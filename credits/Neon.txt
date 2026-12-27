@@ -1,0 +1,8 @@
+Neon - Valorant
+Sketch Nerd (https://sketchfab.com/Sketchnerd)
+https://sketchfab.com/3d-models/neon-valorant-4c28be54d3524b5d989ed66e8f1a4bfa
+CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+Автор и условия использования указаны по метаданным предоставленной модели.
+Оптимизированы скелет, сетка, текстуры и материалы. Добавлены анимации, привязка оружия и постановка ног.
+Изменения внесены для RIFT DUEL 3.0.
