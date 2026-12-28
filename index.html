@@ -4,10 +4,10 @@
 <meta charset="UTF-8">
 <!--ROOMS-->
 <meta name="theme-color" content="#090e1e">
-<title>RIFT DUEL — 1 на 1 и 2 на 2</title>
+<title>RIFT DUEL — Командный бой и дуэли</title>
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 52 52'%3E%3Crect width='52' height='52' rx='8' fill='%2309151f'/%3E%3Cpath transform='translate(5 6)' fill='%2365f4d0' d='M1 1H32L41 10 29 22H18L30 10H10zM1 7l10 10v12L1 39zM15 25h13l13 13H28Z'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="./duel-3cd67c7da5918431.css">
-<link rel="modulepreload" href="./duel-6caca1d31ca98030.js">
+<link rel="stylesheet" href="./duel-6128ae36d604cca8.css">
+<link rel="modulepreload" href="./duel-7364b1a2ccc5865a.js">
 <link rel="modulepreload" href="./effects-8cbbb0a722b54990.js">
 <link rel="preload" as="fetch" crossorigin href="./kit/vandal-49f0992a7477b9ba.bin">
 <link rel="preload" as="fetch" crossorigin href="./kit/bulldog-6902182a20665bf0.bin">
@@ -47,12 +47,7 @@
 <main id="menu">
   <div id="sparks"></div>
   <div id="mast">
-    <div class="account">
-      <button id="toMenu" title="Настройки" aria-label="Настройки"><svg class="brand"><use href="#crest"/></svg><i></i></button>
-      <div id="rules"><span>До 5 побед</span><span>45 сек</span></div>
-      <i class="ruleBadge"><svg><use href="#aim"/></svg></i>
-      <i class="ruleBadge"><svg><use href="#pin"/></svg></i>
-    </div>
+    <button id="toMenu" title="Главное меню" aria-label="Главное меню"><svg class="brand"><use href="#crest"/></svg><i></i></button>
     <nav aria-label="Главное меню">
       <button id="navMaps" aria-haspopup="dialog">Карты</button>
       <button id="navGuns" aria-haspopup="dialog">Арсенал</button>
@@ -65,19 +60,15 @@
       <button class="square" id="fullscreen" aria-label="Во весь экран" title="Во весь экран"><svg><use href="#full"/></svg></button>
       <button class="square" id="settings" aria-label="Настройки" title="Настройки"><svg><use href="#gear"/></svg></button>
     </div>
-    <aside id="party" aria-label="Состав дуэли">
-      <button id="groupToggle" aria-expanded="true" aria-controls="groupInfo" title="Свернуть группу"><svg><use href="#users"/></svg><span>Группа</span><svg><use href="#chev"/></svg></button>
+    <aside id="party" class="collapsed" aria-label="Состав матча">
+      <button id="groupToggle" aria-expanded="false" aria-label="Группа" aria-controls="groupInfo" title="Развернуть группу"><svg><use href="#users"/></svg><span>Группа</span><svg><use href="#chev"/></svg></button>
       <button id="profile" title="Изменить профиль" aria-label="Изменить профиль"><i class="face"></i><span><b id="username">Игрок</b><small>В меню</small></span><svg><use href="#pencil"/></svg></button>
       <div id="groupInfo">
         <strong>Соперник</strong>
-        <button id="botInfo" title="Настроить дуэль"><i class="face"></i><span>Бот<small id="rivalSkill"></small></span><svg><use href="#chev"/></svg></button>
+        <button id="botInfo" title="Настроить матч"><i class="face"></i><span>Бот</span><svg><use href="#chev"/></svg></button>
         <strong>В этой сессии</strong>
         <div class="matchTally">Матчи<b id="sessionPlays">0</b></div>
         <div class="matchTally">Победы<b id="sessionWins">0</b></div>
-      </div>
-      <div class="partyFoot">
-        <button id="squadGuns" title="Арсенал" aria-label="Арсенал"><svg><use href="#rifle"/></svg></button>
-        <button id="squadHelp" title="Управление" aria-label="Управление"><svg><use href="#keys"/></svg></button>
       </div>
     </aside>
   </div>
@@ -91,19 +82,17 @@
       M477 0H531L514 17H477ZM477 31H525L508 48H477ZM477 63H527V80H477Z
       M537 0H556V63H572V80H537Z"/>
     </svg>
-    <span>Дуэль <i></i> 1 на 1</span>
   </h1>
   <section id="lobby" aria-label="Быстрая игра">
     <div class="railBlock">
       <button id="mapSelect" title="Выбрать карту" aria-haspopup="dialog" aria-keyshortcuts="M">
-        <span class="railTitle">Карта дуэли</span>
+        <span class="railTitle">Карта матча</span>
         <span id="mapShot"><strong id="mapName"></strong><kbd>M</kbd></span>
       </button>
     </div>
     <div class="railBlock">
-      <div class="railTitle">Снаряжение</div>
-      <button id="weapons" title="Открыть арсенал" aria-haspopup="dialog" aria-keyshortcuts="B">
-        <i class="silhouette"></i><strong id="equipName"></strong><kbd data-binding="KeyB">B</kbd>
+      <button class="railTitle" id="weapons" title="Открыть арсенал" aria-haspopup="dialog" aria-keyshortcuts="B">
+        Снаряжение<kbd data-binding="KeyB">B</kbd>
       </button>
       <div id="startSlots" role="group" aria-label="Выбрать стартовое оружие"></div>
       <label id="quick"><svg><use href="#bots"/></svg>Бот<span id="levelText"></span><svg viewBox="0 0 18 12"><path d="m2 2 7 7 7-7"/></svg>
@@ -111,8 +100,8 @@
     </label>
     </div>
     <div class="railBlock">
-      <div class="railTitle">Быстрая игра</div>
-      <button id="bot" aria-label="Играть с ботом"><svg><use href="#aim"/></svg>С ботом<span>1 на 1</span></button>
+      <button id="matchRules" class="railTitle" title="Режим и время матча" aria-haspopup="dialog"></button>
+      <button id="bot"><svg><use href="#aim"/></svg>Быстрый старт</button>
       <button id="friend" disabled title="Сетевая игра пока недоступна" aria-haspopup="dialog"><svg><use href="#users"/></svg>Играть с другом</button>
     </div>
   </section>
@@ -188,23 +177,22 @@
     </div>
     <div id="lowAmmo" hidden><kbd data-binding="KeyR">R</kbd><span>Перезарядить</span></div>
     <table id="recap" hidden>
-      <caption><span id="boardTitle"></span><span id="boardMode"></span></caption>
+      <caption><span>Матч · <span id="boardTitle"></span></span><span id="boardMode"></span></caption>
       <thead><tr><th>Игрок</th><th>Пули</th><th>Попало</th><th>Точность</th><th>В голову</th><th>Урон</th><th title="Попадания / удары">Нож</th></tr></thead>
       <tbody>
         <tr><th scope="row"></th><td></td><td></td><td></td><td></td><td></td><td></td></tr>
         <tr><th scope="row"></th><td></td><td></td><td></td><td></td><td></td><td></td></tr>
       </tbody>
-      <tfoot><tr><td colspan="7"><span id="roundScore"></span><span id="roundRecord"></span></td></tr></tfoot>
+      <tfoot><tr><td colspan="7"><span id="roundRecord"></span></td></tr></tfoot>
     </table>
     <aside id="combatReport" aria-label="Боевой отчёт">
       <div id="lastDuel" hidden>
         <b>Вас устранил</b><div><span id="killerName"></span><i class="silhouette" id="killerGun"></i></div>
       </div>
-      <div class="reportHead">Боевой отчёт</div>
+      <div class="reportHead" id="reportRound"></div>
       <div class="exchange"><span>Нанесено</span><strong id="dealt">0</strong><span>Получено</span><strong id="taken">0</strong></div>
       <div class="zones"><span id="hitsFor"></span><i>Попадания</i><span id="hitsAgainst"></span></div>
       <div class="zones"><span id="headFor"></span><i>В голову</i><span id="headAgainst"></span></div>
-      <div id="reportRound"></div>
     </aside>
     <output id="perf" hidden><b id="rate"></b><span id="lag"></span><small id="detail"></small></output>
   </div>
@@ -226,5 +214,5 @@
 </dialog>
 <div id="toast" role="status"></div>
 
-<script type="module" src="./duel-6caca1d31ca98030.js"></script>
+<script type="module" src="./duel-7364b1a2ccc5865a.js"></script>
 </body></html>
