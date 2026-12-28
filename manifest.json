@@ -1,0 +1,228 @@
+{
+  "script": "./duel-6caca1d31ca98030.js",
+  "style": "./duel-3cd67c7da5918431.css",
+  "bank": "./effects-8cbbb0a722b54990.js",
+  "models": {
+    "vandal": "./kit/vandal-49f0992a7477b9ba.bin",
+    "bulldog": "./kit/bulldog-6902182a20665bf0.bin",
+    "operator": "./kit/operator-d43bf9288afb4b8f.bin",
+    "wingman": "./kit/wingman-9598766f21784a5f.bin",
+    "karambit": "./kit/karambit-876cf907ee117d9c.bin",
+    "ghost": "./kit/ghost-623d2ce376a04dcc.bin",
+    "neon": "./kit/neon-329aec9135001d36.bin"
+  },
+  "lighting": {
+    "sirocco": "./sky/sirocco-1b4b8907757a4b80.bin",
+    "floe": "./sky/floe-d0a63959784ac4d8.bin",
+    "vesper": "./sky/vesper-426da8c51dccb713.bin",
+    "hinoki": "./sky/hinoki-8658590794001e04.bin"
+  },
+  "ambience": {
+    "sirocco": "./audio/sirocco-d8d9fdf9d8834844.mp3",
+    "floe": "./audio/floe-10f330b2f10f151e.mp3",
+    "vesper": "./audio/vesper-ae1a96f21de8fbbc.mp3",
+    "hinoki": "./audio/hinoki-d3e2a190b43750e4.mp3"
+  },
+  "files": {
+    "kit/vandal-49f0992a7477b9ba.bin": {
+      "revision": "49f0992a7477b9ba",
+      "bytes": 946306
+    },
+    "kit/bulldog-6902182a20665bf0.bin": {
+      "revision": "6902182a20665bf0",
+      "bytes": 133959
+    },
+    "kit/operator-d43bf9288afb4b8f.bin": {
+      "revision": "d43bf9288afb4b8f",
+      "bytes": 384736
+    },
+    "kit/wingman-9598766f21784a5f.bin": {
+      "revision": "9598766f21784a5f",
+      "bytes": 679072
+    },
+    "kit/karambit-876cf907ee117d9c.bin": {
+      "revision": "876cf907ee117d9c",
+      "bytes": 301851
+    },
+    "kit/ghost-623d2ce376a04dcc.bin": {
+      "revision": "623d2ce376a04dcc",
+      "bytes": 437183
+    },
+    "kit/neon-329aec9135001d36.bin": {
+      "revision": "329aec9135001d36",
+      "bytes": 1064569
+    },
+    "sky/sirocco-1b4b8907757a4b80.bin": {
+      "revision": "1b4b8907757a4b80",
+      "bytes": 75721
+    },
+    "sky/floe-d0a63959784ac4d8.bin": {
+      "revision": "d0a63959784ac4d8",
+      "bytes": 81642
+    },
+    "sky/vesper-426da8c51dccb713.bin": {
+      "revision": "426da8c51dccb713",
+      "bytes": 147519
+    },
+    "sky/hinoki-8658590794001e04.bin": {
+      "revision": "8658590794001e04",
+      "bytes": 147867
+    },
+    "audio/sirocco-d8d9fdf9d8834844.mp3": {
+      "revision": "d8d9fdf9d8834844",
+      "bytes": 96381
+    },
+    "audio/floe-10f330b2f10f151e.mp3": {
+      "revision": "10f330b2f10f151e",
+      "bytes": 96381
+    },
+    "audio/vesper-ae1a96f21de8fbbc.mp3": {
+      "revision": "ae1a96f21de8fbbc",
+      "bytes": 96381
+    },
+    "audio/hinoki-d3e2a190b43750e4.mp3": {
+      "revision": "d3e2a190b43750e4",
+      "bytes": 96381
+    },
+    "effects-8cbbb0a722b54990.js": {
+      "revision": "8cbbb0a722b54990",
+      "bytes": 1328607
+    },
+    "assets/coast-LUXPJNNE.webp": {
+      "revision": "973ab1684882d5df",
+      "bytes": 74366
+    },
+    "duel-6caca1d31ca98030.js": {
+      "revision": "6caca1d31ca98030",
+      "bytes": 1292693
+    },
+    "assets/onest-latin-wght-normal-AHFA22FB.woff2": {
+      "revision": "68263d3805f0a5b6",
+      "bytes": 36896
+    },
+    "assets/onest-cyrillic-wght-normal-J3KHMDPV.woff2": {
+      "revision": "264bbdbc32eb9e74",
+      "bytes": 15364
+    },
+    "assets/saira-latin-wght-normal-VN37B54Q.woff2": {
+      "revision": "2578008aaf7ae67d",
+      "bytes": 35496
+    },
+    "assets/map-sirocco-QNZWO6LK.webp": {
+      "revision": "5c0bdb8f783b2e03",
+      "bytes": 54646
+    },
+    "assets/map-floe-JMDFGX4I.webp": {
+      "revision": "e06419ca7963930c",
+      "bytes": 59102
+    },
+    "assets/map-vesper-Y4II6YOM.webp": {
+      "revision": "0128bcb96f2c23d7",
+      "bytes": 65706
+    },
+    "assets/map-hinoki-L3P2BAE2.webp": {
+      "revision": "773a1fe65f5e4bc0",
+      "bytes": 66840
+    },
+    "assets/portraits-KTS7YWII.webp": {
+      "revision": "b542c42c73100137",
+      "bytes": 38444
+    },
+    "assets/duelists-AOBWJ5CL.webp": {
+      "revision": "454de9f6f8e98a6a",
+      "bytes": 374434
+    },
+    "assets/tide-sky-BUYBFW5Z.webp": {
+      "revision": "8c8587a3e309635c",
+      "bytes": 190596
+    },
+    "assets/outline-vandal-JYXTEFPD.webp": {
+      "revision": "ceb87afb06f86da8",
+      "bytes": 4380
+    },
+    "assets/outline-bulldog-GC5IEQMN.webp": {
+      "revision": "16b9af861438f559",
+      "bytes": 4412
+    },
+    "assets/outline-operator-K6ZQIYEI.webp": {
+      "revision": "32cb481fe01c7def",
+      "bytes": 3384
+    },
+    "assets/outline-wingman-NTO3VZ2G.webp": {
+      "revision": "d493f02c82c544c9",
+      "bytes": 5890
+    },
+    "assets/outline-karambit-BAXVPW7D.webp": {
+      "revision": "5a84eab4bf1ee086",
+      "bytes": 5230
+    },
+    "assets/outline-ghost-A6CDD3RV.webp": {
+      "revision": "4960e4196d88f0cd",
+      "bytes": 2962
+    },
+    "duel-3cd67c7da5918431.css": {
+      "revision": "3cd67c7da5918431",
+      "bytes": 103129
+    },
+    "credits/Bulldog.txt": {
+      "revision": "b897893beedcefce",
+      "bytes": 580
+    },
+    "credits/Ghost.txt": {
+      "revision": "1fe3813bf7d9016c",
+      "bytes": 600
+    },
+    "credits/Karambit.txt": {
+      "revision": "96c18ff8837876a0",
+      "bytes": 613
+    },
+    "credits/Neon.txt": {
+      "revision": "82c37260f6317154",
+      "bytes": 592
+    },
+    "credits/Operator.txt": {
+      "revision": "0aff90cf36fe9faa",
+      "bytes": 578
+    },
+    "credits/Vandal.txt": {
+      "revision": "673b232276a8c89b",
+      "bytes": 557
+    },
+    "credits/Wingman.txt": {
+      "revision": "a1863f5061ec0120",
+      "bytes": 570
+    },
+    "credits/audio.txt": {
+      "revision": "76733f20aa948de4",
+      "bytes": 1969
+    },
+    "credits/fflate.txt": {
+      "revision": "805f6cb28bb8b6d3",
+      "bytes": 1069
+    },
+    "credits/meshoptimizer.txt": {
+      "revision": "f03037ca7bad1e3e",
+      "bytes": 1079
+    },
+    "credits/onest.txt": {
+      "revision": "071195d8806e226f",
+      "bytes": 4384
+    },
+    "credits/saira.txt": {
+      "revision": "f2665d4718b452b3",
+      "bytes": 4386
+    },
+    "credits/three.txt": {
+      "revision": "bfe119ea4fd413f5",
+      "bytes": 1081
+    },
+    "credits/ws.txt": {
+      "revision": "2b29dcfe0d6471f7",
+      "bytes": 1183
+    },
+    "index.html": {
+      "revision": "52c5220a29b5f681",
+      "bytes": 16840
+    }
+  }
+}
