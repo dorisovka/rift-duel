@@ -1,6 +1,6 @@
 {
-  "script": "./rift-6b743718b2d7d99a.js",
-  "style": "./rift-88a0ce141c1ede54.css",
+  "script": "./rift-530d13507ba993df.js",
+  "style": "./rift-6e97db9c0edf0036.css",
   "bank": "./effects-8cbbb0a722b54990.js",
   "models": {
     "vandal": "./kit/vandal-48f35e80e1e25b76.bin",
@@ -12,13 +12,13 @@
     "neon": "./kit/neon-4249478012f62ed1.bin"
   },
   "lighting": {
-    "sirocco": "./sky/sirocco-7f374c79df83beac.bin",
-    "floe": "./sky/floe-89fb2f28d64af27f.bin",
-    "vesper": "./sky/vesper-b917cfb057a29e88.bin",
-    "hinoki": "./sky/hinoki-87400f17088a796a.bin"
+    "sirocco": "./sky/sirocco-c54356c4bf4d0b19.bin",
+    "floe": "./sky/floe-90bcde4c6571baec.bin",
+    "vesper": "./sky/vesper-845fa4f01bed83d7.bin",
+    "hinoki": "./sky/hinoki-5df973f90fb5d9f3.bin"
   },
   "districts": {
-    "vesper": "./district/vesper-cd1d8f30cdd45cf6.bin"
+    "vesper": "./district/vesper-a49cc4ebc99d558e.bin"
   },
   "ambience": {
     "sirocco": "./audio/sirocco-d8d9fdf9d8834844.mp3",
@@ -55,25 +55,25 @@
       "revision": "4249478012f62ed1",
       "bytes": 1064569
     },
-    "sky/sirocco-7f374c79df83beac.bin": {
-      "revision": "7f374c79df83beac",
-      "bytes": 901924
+    "sky/sirocco-c54356c4bf4d0b19.bin": {
+      "revision": "c54356c4bf4d0b19",
+      "bytes": 917518
     },
-    "sky/floe-89fb2f28d64af27f.bin": {
-      "revision": "89fb2f28d64af27f",
-      "bytes": 991338
+    "sky/floe-90bcde4c6571baec.bin": {
+      "revision": "90bcde4c6571baec",
+      "bytes": 1022432
     },
-    "sky/vesper-b917cfb057a29e88.bin": {
-      "revision": "b917cfb057a29e88",
-      "bytes": 544938
+    "sky/vesper-845fa4f01bed83d7.bin": {
+      "revision": "845fa4f01bed83d7",
+      "bytes": 7564199
     },
-    "sky/hinoki-87400f17088a796a.bin": {
-      "revision": "87400f17088a796a",
-      "bytes": 2759103
+    "sky/hinoki-5df973f90fb5d9f3.bin": {
+      "revision": "5df973f90fb5d9f3",
+      "bytes": 2797890
     },
-    "district/vesper-cd1d8f30cdd45cf6.bin": {
-      "revision": "cd1d8f30cdd45cf6",
-      "bytes": 3278618
+    "district/vesper-a49cc4ebc99d558e.bin": {
+      "revision": "a49cc4ebc99d558e",
+      "bytes": 3649110
     },
     "audio/sirocco-d8d9fdf9d8834844.mp3": {
       "revision": "d8d9fdf9d8834844",
@@ -99,9 +99,9 @@
       "revision": "973ab1684882d5df",
       "bytes": 74366
     },
-    "rift-6b743718b2d7d99a.js": {
-      "revision": "6b743718b2d7d99a",
-      "bytes": 2121768
+    "rift-530d13507ba993df.js": {
+      "revision": "530d13507ba993df",
+      "bytes": 2138502
     },
     "assets/onest-latin-wght-normal-AHFA22FB.woff2": {
       "revision": "68263d3805f0a5b6",
@@ -207,13 +207,25 @@
       "revision": "d4290ddec8483cd1",
       "bytes": 157980
     },
+    "assets/DINNextCYR-Regular-SHQH2DZL.otf": {
+      "revision": "aa94666d7cb2bd83",
+      "bytes": 110708
+    },
+    "assets/DINNextCYR-Medium-3T677AMC.ttf": {
+      "revision": "f3a130c408eb9754",
+      "bytes": 157488
+    },
+    "assets/DINNextCYR-Bold-PHS7JVB3.ttf": {
+      "revision": "e1daf7a34557cf26",
+      "bytes": 124820
+    },
     "assets/DINNextCYR-Heavy-MNVJQYTJ.ttf": {
       "revision": "5e0357e7adc61def",
       "bytes": 125344
     },
-    "rift-88a0ce141c1ede54.css": {
-      "revision": "88a0ce141c1ede54",
-      "bytes": 155941
+    "rift-6e97db9c0edf0036.css": {
+      "revision": "6e97db9c0edf0036",
+      "bytes": 165987
     },
     "credits/Bulldog.txt": {
       "revision": "f3e1de207ed384e2",
@@ -280,8 +292,8 @@
       "bytes": 1183
     },
     "index.html": {
-      "revision": "e909c5118a2490a5",
-      "bytes": 25829
+      "revision": "d69bb9e3c3e50aee",
+      "bytes": 26255
     }
   }
 }

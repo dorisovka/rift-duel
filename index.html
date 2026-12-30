@@ -6,8 +6,8 @@
 <meta name="theme-color" content="#090e1e">
 <title>Rift — Командный бой и дуэли</title>
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 52 52'%3E%3Crect width='52' height='52' rx='8' fill='%2309151f'/%3E%3Cpath transform='translate(5 6)' fill='%2365f4d0' d='M1 1H32L41 10 29 22H18L30 10H10zM1 7l10 10v12L1 39zM15 25h13l13 13H28Z'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="./rift-88a0ce141c1ede54.css">
-<link rel="modulepreload" href="./rift-6b743718b2d7d99a.js">
+<link rel="stylesheet" href="./rift-6e97db9c0edf0036.css">
+<link rel="modulepreload" href="./rift-530d13507ba993df.js">
 <link rel="modulepreload" href="./effects-8cbbb0a722b54990.js">
 <link rel="preload" as="fetch" crossorigin href="./kit/vandal-48f35e80e1e25b76.bin">
 <link rel="preload" as="fetch" crossorigin href="./kit/bulldog-72a7df9c969180cc.bin">
@@ -43,14 +43,20 @@
   <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M4 2Q4 0 6 1l17 10q1 1 0 2L6 23q-2 1-2-1Z"/></symbol>
   <symbol id="keys" viewBox="0 0 36 22"><rect x="1.5" y="2.6" width="33" height="17" rx="4" stroke-width="2.2"/><path d="M7 8h1m4 0h1m4 0h1m4 0h1m4 0h1M7 13h1m4 0h10m4 0h2" stroke-linecap="square" stroke-width="2.4"/></symbol>
   <symbol id="pause" viewBox="0 0 24 24"><path d="M7.5 3v18m9-18v18" stroke-width="5" stroke-linecap="butt"/></symbol>
-  <symbol id="railJoin" viewBox="0 0 98 57" preserveAspectRatio="none">
-    <path d="M0 56.5h6q4 0 7-3L56 10q3-3 8-3M27 21l10-10q4-4 10-4h51M75 7l6-6"/>
-  </symbol>
   <defs>
+    <!-- The first 113 units are the meter. Both counters use the same bend. -->
+    <path id="railJoin" vector-effect="non-scaling-stroke"
+      d="M0 56H119q4 0 7-3l43-43q3-3 8-3h34M140 21l10-10q4-4 10-4h17M188 7l6-6"/>
     <!-- One 113-unit action slot. The frame stops at the centre diamond. -->
+    <linearGradient id="skillEdge">
+      <stop stop-color="white" stop-opacity=".92"/>
+      <stop offset=".04" stop-color="white" stop-opacity=".44"/>
+      <stop offset=".96" stop-color="white" stop-opacity=".44"/>
+      <stop offset="1" stop-color="white" stop-opacity=".92"/>
+    </linearGradient>
     <g id="skillFrame">
-      <path d="M10 10.5h1.5q1 0 2 1L23 21q4.5 4.5 11 4.5h20.5m4 0H79q6.5 0 11-4.5l9.5-9.5q1-1 2-1h1.5"
-        fill="none" stroke="white" stroke-opacity=".44" stroke-width="1" vector-effect="non-scaling-stroke"/>
+      <path d="M10 10.5h1.5q1 0 2 1L23 21q4.5 4.5 11 4.5h20m5 0H79q6.5 0 11-4.5l9.5-9.5q1-1 2-1h1.5"
+        fill="none" stroke="url(#skillEdge)" stroke-width="1" vector-effect="non-scaling-stroke"/>
       <path fill="white" d="M56.5 23l2.5 2.5-2.5 2.5-2.5-2.5z"/>
     </g>
     <path id="skillFill" d="M18 10h77l-8 8q-3.5 3.5-9 3.5H35q-5.5 0-9-3.5z"/>
@@ -114,7 +120,7 @@
   <section id="lobby" aria-label="Быстрая игра">
     <div class="railBlock">
       <button id="mapSelect" title="Выбрать карту" aria-haspopup="dialog" aria-keyshortcuts="M">
-        <span class="railTitle">Карта матча</span>
+        <span class="railTitle">Карта</span>
         <span id="mapShot"><strong id="mapName"></strong><kbd>M</kbd></span>
       </button>
     </div>
@@ -123,7 +129,7 @@
         Снаряжение<kbd data-binding="KeyB">B</kbd>
       </button>
       <div id="startSlots" role="group" aria-label="Выбрать стартовое оружие"></div>
-      <div id="startKit" hidden><i class="silhouette" data-gun="6"></i><span>Пистолетный раунд<br><small>Закупка до старта</small></span></div>
+      <div id="startKit" hidden><i class="silhouette" data-gun="6"></i><span>Пистолетный раунд</span></div>
       <label id="quick"><svg><use href="#bots"/></svg>Бот<span id="levelText"></span><svg viewBox="0 0 18 12"><path d="m2 2 7 7 7-7"/></svg>
       <select id="levelQuick" aria-label="Сложность бота"><option value="0">Лёгкий</option><option value="1">Средний</option><option value="2">Сложный</option></select>
     </label>
@@ -131,7 +137,7 @@
     <div class="railBlock">
       <button id="matchRules" class="railTitle" title="Режим и время матча" aria-haspopup="dialog"></button>
       <button id="bot"><svg><use href="#aim"/></svg>Быстрый старт</button>
-      <button id="openBreach" aria-haspopup="dialog"><svg><use href="#nodeIcon"/></svg>Прорыв <b>5×5</b><svg><use href="#chev"/></svg></button>
+      <button id="openBreach" aria-haspopup="dialog"><svg><use href="#nodeIcon"/></svg>Прорыв<svg><use href="#chev"/></svg></button>
       <button id="friend" disabled title="Сетевая игра пока недоступна" aria-haspopup="dialog"><svg><use href="#users"/></svg>Играть с другом</button>
     </div>
   </section>
@@ -148,10 +154,12 @@
       <div class="plate">
         <div class="team"><span id="ownName">ВЫ</span><i class="wins" id="ownWins"></i><svg class="sideMark" id="alliesSide" role="img"><use/></svg><div class="roster" id="allies"></div><b id="ours">0</b><small id="ownLive"></small></div>
         <div id="clock">0:45</div>
-        <svg class="timeFrame" aria-hidden="true" viewBox="0 0 320 120" preserveAspectRatio="none">
-          <path d="M0 1h39q11 0 22 9l83 83h11l6 5 6-5h11l83-83q11-9 22-9h37"/>
-          <path d="m120 80 13 13h11l5 5v4l12 11 12-11v-4l5-5h11l13-13M161 112v7"/>
-        </svg>
+        <div class="scoreRule" aria-hidden="true">
+          <svg class="timeFrame" viewBox="0 0 320 120" preserveAspectRatio="none">
+            <path vector-effect="non-scaling-stroke" d="M-480 0H39q11 0 22 10l83 83h10l6 5 6-5h10l83-83q11-10 22-10H800
+              M119 80l13 13h12l5 5v4l11 11 11-11v-4l5-5h12l13-13M160 113v6"/>
+          </svg>
+        </div>
         <div class="team opp"><span id="rival">БОТ</span><i class="wins" id="theirWins"></i><svg class="sideMark" id="enemiesSide" role="img"><use/></svg><div class="roster" id="enemies"></div><b id="theirs">0</b><small id="theirLive"></small></div>
       </div>
       <div class="round"><span id="round">РАУНД 1</span></div>
@@ -170,19 +178,19 @@
     <div id="prep" hidden>
       <div class="prepSummary">
         <small id="prepLabel"></small>
-        <span>Устройство <b id="prepTool"></b></span>
+        <span><b id="prepTool"></b></span>
       </div>
       <strong id="prepRole"></strong>
       <span id="prepGoal"></span>
       <div id="prepActions">
         <span><kbd data-binding="KeyB">B</kbd> Закупка <b id="prepMoney"></b></span>
-        <span id="switchGoal"><kbd data-binding="KeyE">E</kbd> Сменить узел</span>
+        <span id="switchGoal"><kbd data-binding="KeyE">E</kbd> Узел</span>
         <span><kbd>M</kbd> Карта</span>
         <span><kbd>Enter</kbd> В бой</span>
       </div>
     </div>
     <div id="pickup" hidden><kbd data-binding="KeyG">G</kbd><span id="pickLabel"></span><b id="pickAmmo"></b></div>
-    <div id="toolGuide" hidden><strong id="toolPlace"></strong><span>Отпустите <kbd data-binding="KeyT">T</kbd> для установки · ПКМ отменяет</span></div>
+    <div id="toolGuide" hidden><strong id="toolPlace"></strong><span>Отпустите <kbd data-binding="KeyT">T</kbd> для установки · ПКМ — отмена</span></div>
     <div id="drillBar" hidden>
       <div><span id="drillCue"></span><b id="drillIndex"></b></div>
       <div id="drillSteps" aria-hidden="true"></div><span id="drillInfo"></span>
@@ -210,10 +218,10 @@
           <path d="M4 4.5 14 2l10 2.5V16l-10 10-10-10z" fill="#16292c77" stroke-width="1.6"/>
           <path d="M14 8v9m-4.5-4.5h9" stroke-width="3.6" stroke-linecap="butt" stroke="white"/>
         </svg>
-        <strong id="health">100</strong><div id="bars"><span></span></div>
+        <strong id="health">100</strong><div id="bars" class="counterRule" aria-hidden="true">
+          <span><svg viewBox="0 7 211 49" preserveAspectRatio="none"><use href="#railJoin"/></svg></span>
+        </div>
       </div>
-      <svg class="railLink" aria-hidden="true"><use href="#railJoin"/></svg>
-      <svg class="railLink right" aria-hidden="true"><use href="#railJoin"/></svg>
       <div id="skills">
         <div id="nodeKey" aria-label="Узел" hidden>
           <svg><use href="#nodeIcon"/></svg>
@@ -256,7 +264,9 @@
         <strong id="count">24</strong>
         <span class="reserve" id="reserve"><svg><use href="#bullets"/></svg><span id="spare">∞</span></span>
         <b id="heldGun" class="silhouette" data-gun="1"></b>
-        <div id="mag"><span></span></div>
+        <div id="mag" class="counterRule" aria-hidden="true">
+          <span><svg viewBox="0 7 211 49" preserveAspectRatio="none"><use href="#railJoin"/></svg></span>
+        </div>
       </div>
     </div>
     <div id="roundCash" hidden aria-label="Кредиты"><svg aria-hidden="true"><use href="#creditIcon"/></svg><span id="cashValue"></span></div>
@@ -332,7 +342,7 @@
           <p id="fieldSwap" hidden><kbd data-binding="KeyE">E</kbd><span id="fieldOrder">Сменить узел</span></p>
           <p id="fieldWatch" hidden></p>
           <p id="fieldSignal" hidden></p>
-          <p><kbd>M</kbd> Отпустить для выхода</p>
+          <p>Отпустите <kbd>M</kbd></p>
         </div>
       </div>
     </div>
@@ -355,5 +365,5 @@
 </dialog>
 <div id="toast" role="status"></div>
 
-<script type="module" src="./rift-6b743718b2d7d99a.js"></script>
+<script type="module" src="./rift-530d13507ba993df.js"></script>
 </body></html>
