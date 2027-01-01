@@ -6,9 +6,9 @@
 <meta name="theme-color" content="#090e1e">
 <title>Rift — Командный бой и дуэли</title>
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 52 52'%3E%3Crect width='52' height='52' rx='8' fill='%2309151f'/%3E%3Cpath transform='translate(5 6)' fill='%2365f4d0' d='M1 1H32L41 10 29 22H18L30 10H10zM1 7l10 10v12L1 39zM15 25h13l13 13H28Z'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="./rift-6e97db9c0edf0036.css">
-<link rel="modulepreload" href="./rift-530d13507ba993df.js">
-<link rel="modulepreload" href="./effects-8cbbb0a722b54990.js">
+<link rel="stylesheet" href="./rift-5a23a10bfcb4f925.css">
+<link rel="modulepreload" href="./rift-5570de8c97fe6a9e.js">
+<link rel="modulepreload" href="./effects-7146de44146bf0b8.js">
 <link rel="preload" as="fetch" crossorigin href="./kit/vandal-48f35e80e1e25b76.bin">
 <link rel="preload" as="fetch" crossorigin href="./kit/bulldog-72a7df9c969180cc.bin">
 <link rel="preload" as="fetch" crossorigin href="./kit/operator-abca82e143fb9174.bin">
@@ -130,8 +130,8 @@
       </button>
       <div id="startSlots" role="group" aria-label="Выбрать стартовое оружие"></div>
       <div id="startKit" hidden><i class="silhouette" data-gun="6"></i><span>Пистолетный раунд</span></div>
-      <label id="quick"><svg><use href="#bots"/></svg>Бот<span id="levelText"></span><svg viewBox="0 0 18 12"><path d="m2 2 7 7 7-7"/></svg>
-      <select id="levelQuick" aria-label="Сложность бота"><option value="0">Лёгкий</option><option value="1">Средний</option><option value="2">Сложный</option></select>
+      <label id="quick"><svg><use href="#bots"/></svg><span id="quickRoster"></span><span id="levelText"></span><svg viewBox="0 0 18 12"><path d="m2 2 7 7 7-7"/></svg>
+      <select id="levelQuick"><option value="0">Лёгкий</option><option value="1">Средний</option><option value="2">Сложный</option></select>
     </label>
     </div>
     <div class="railBlock">
@@ -174,7 +174,6 @@
         <i></i>
       </div>
     </div>
-    <div id="episodeCount" hidden>Тренировка · Старт через <b>2</b></div>
     <div id="prep" hidden>
       <div class="prepSummary">
         <small id="prepLabel"></small>
@@ -210,6 +209,7 @@
     <div id="cross" class="cross"><i></i><i></i><i></i><i></i></div>
     <div id="marker" class="marker"></div><div id="hitname" class="hitname"></div>
     <div id="strip">
+      <div id="returnNotice" role="status" hidden><b>Снова в бою</b> <span id="lastImpact"></span></div>
       <div id="protection" class="condition" hidden><svg viewBox="0 0 24 24"><path d="M3 5l9-3 9 3v9l-9 8-9-8zM8 11l3 3 5-6"/></svg>Защита</div>
       <div id="slow" class="condition" hidden><svg viewBox="0 0 24 24"><path d="m3 5 9 6 9-6M3 13l9 6 9-6"/></svg>Замедление</div>
       <div id="assist" role="status" hidden><svg aria-label="Урон"><use href="#supportHit"/></svg>Помощь</div>
@@ -294,7 +294,14 @@
       <span id="fallbackName"></span>
     </div>
     <table id="recap" hidden>
-      <caption><span>Матч · <span id="boardTitle"></span></span><span id="boardLegend">Устранения / Смерти / Помощь</span><span id="boardMode"></span></caption>
+      <caption>
+        <span>Матч · <span id="boardTitle"></span></span>
+        <span id="boardLegend">Устранения / Смерти / Помощь</span>
+        <span id="boardRule">1 устранение = 1 очко</span>
+        <span id="boardMode"></span>
+        <span id="boardOurs" data-side="ours" hidden>Ваша команда <b></b></span>
+        <span id="boardTheirs" data-side="theirs" hidden>Соперники <b></b></span>
+      </caption>
       <thead><tr><th>Игрок</th><th>Пули</th><th>Попало</th><th>Точность</th><th>В голову</th><th>Урон</th><th title="Попадания / удары">Нож</th><th class="boardKit">Снаряжение</th></tr></thead>
       <tbody>
         <tr><th scope="row"></th><td></td><td></td><td></td><td></td><td></td><td></td><td class="boardKit"></td></tr>
@@ -365,5 +372,5 @@
 </dialog>
 <div id="toast" role="status"></div>
 
-<script type="module" src="./rift-530d13507ba993df.js"></script>
+<script type="module" src="./rift-5570de8c97fe6a9e.js"></script>
 </body></html>
