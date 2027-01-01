@@ -1,22 +1,20 @@
 {
-  "script": "./rift-5570de8c97fe6a9e.js",
-  "style": "./rift-5a23a10bfcb4f925.css",
+  "script": "./rift-a42e69f71ec9baa7.js",
+  "style": "./rift-c3590869ba18a423.css",
   "bank": "./effects-7146de44146bf0b8.js",
   "models": {
     "vandal": "./kit/vandal-48f35e80e1e25b76.bin",
     "bulldog": "./kit/bulldog-72a7df9c969180cc.bin",
     "operator": "./kit/operator-abca82e143fb9174.bin",
-    "wingman": "./kit/wingman-62299610720b8643.bin",
-    "karambit": "./kit/karambit-614dc0ba5cd8f151.bin",
     "ghost": "./kit/ghost-9cbb87477e643619.bin",
     "neon": "./kit/neon-4249478012f62ed1.bin"
   },
   "surfaces": "./plates-7e4b45e7280a6595.bin",
   "lighting": {
-    "sirocco": "./sky/sirocco-47aba44f18874e73.bin",
-    "floe": "./sky/floe-4a38a476459324f5.bin",
-    "vesper": "./sky/vesper-2855037b34bc7c4a.bin",
-    "hinoki": "./sky/hinoki-08972daf79882e6a.bin",
+    "sirocco": "./sky/sirocco-bf3b5c13b5ae932f.bin",
+    "floe": "./sky/floe-4fe7f8a4c40adb67.bin",
+    "vesper": "./sky/vesper-ee03f761a8af4310.bin",
+    "hinoki": "./sky/hinoki-5ba107ca7adc7897.bin",
     "zenith": "./sky/zenith-57a6134beff82418.bin"
   },
   "districts": {
@@ -46,14 +44,6 @@
       "revision": "abca82e143fb9174",
       "bytes": 384735
     },
-    "kit/wingman-62299610720b8643.bin": {
-      "revision": "62299610720b8643",
-      "bytes": 679071
-    },
-    "kit/karambit-614dc0ba5cd8f151.bin": {
-      "revision": "614dc0ba5cd8f151",
-      "bytes": 301851
-    },
     "kit/ghost-9cbb87477e643619.bin": {
       "revision": "9cbb87477e643619",
       "bytes": 437176
@@ -62,21 +52,21 @@
       "revision": "4249478012f62ed1",
       "bytes": 1064569
     },
-    "sky/sirocco-47aba44f18874e73.bin": {
-      "revision": "47aba44f18874e73",
-      "bytes": 1220931
+    "sky/sirocco-bf3b5c13b5ae932f.bin": {
+      "revision": "bf3b5c13b5ae932f",
+      "bytes": 1208762
     },
-    "sky/floe-4a38a476459324f5.bin": {
-      "revision": "4a38a476459324f5",
-      "bytes": 1256388
+    "sky/floe-4fe7f8a4c40adb67.bin": {
+      "revision": "4fe7f8a4c40adb67",
+      "bytes": 1288159
     },
-    "sky/vesper-2855037b34bc7c4a.bin": {
-      "revision": "2855037b34bc7c4a",
-      "bytes": 8342475
+    "sky/vesper-ee03f761a8af4310.bin": {
+      "revision": "ee03f761a8af4310",
+      "bytes": 8448323
     },
-    "sky/hinoki-08972daf79882e6a.bin": {
-      "revision": "08972daf79882e6a",
-      "bytes": 2995650
+    "sky/hinoki-5ba107ca7adc7897.bin": {
+      "revision": "5ba107ca7adc7897",
+      "bytes": 2946631
     },
     "sky/zenith-57a6134beff82418.bin": {
       "revision": "57a6134beff82418",
@@ -110,9 +100,9 @@
       "revision": "973ab1684882d5df",
       "bytes": 74366
     },
-    "rift-5570de8c97fe6a9e.js": {
-      "revision": "5570de8c97fe6a9e",
-      "bytes": 2190916
+    "rift-a42e69f71ec9baa7.js": {
+      "revision": "a42e69f71ec9baa7",
+      "bytes": 2256365
     },
     "assets/onest-latin-wght-normal-AHFA22FB.woff2": {
       "revision": "68263d3805f0a5b6",
@@ -198,14 +188,6 @@
       "revision": "32cb481fe01c7def",
       "bytes": 3384
     },
-    "assets/outline-wingman-NTO3VZ2G.webp": {
-      "revision": "d493f02c82c544c9",
-      "bytes": 5890
-    },
-    "assets/outline-karambit-BAXVPW7D.webp": {
-      "revision": "5a84eab4bf1ee086",
-      "bytes": 5230
-    },
     "assets/outline-ghost-A6CDD3RV.webp": {
       "revision": "4960e4196d88f0cd",
       "bytes": 2962
@@ -238,9 +220,9 @@
       "revision": "5e0357e7adc61def",
       "bytes": 125344
     },
-    "rift-5a23a10bfcb4f925.css": {
-      "revision": "5a23a10bfcb4f925",
-      "bytes": 160777
+    "rift-c3590869ba18a423.css": {
+      "revision": "c3590869ba18a423",
+      "bytes": 169978
     },
     "credits/Bulldog.txt": {
       "revision": "f3e1de207ed384e2",
@@ -249,10 +231,6 @@
     "credits/Ghost.txt": {
       "revision": "67a31d7a1c58e306",
       "bytes": 595
-    },
-    "credits/Karambit.txt": {
-      "revision": "33433c85d1262951",
-      "bytes": 608
     },
     "credits/Neon.txt": {
       "revision": "348b59b694780ffe",
@@ -265,10 +243,6 @@
     "credits/Vandal.txt": {
       "revision": "d4cc58f4039f3663",
       "bytes": 552
-    },
-    "credits/Wingman.txt": {
-      "revision": "b6105c28646303d2",
-      "bytes": 565
     },
     "credits/audio.txt": {
       "revision": "849df3c83a0ac145",
@@ -307,8 +281,8 @@
       "bytes": 1183
     },
     "index.html": {
-      "revision": "ef65e4aafd4840b4",
-      "bytes": 26546
+      "revision": "f7e44a2766b85816",
+      "bytes": 26283
     }
   }
 }

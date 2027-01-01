@@ -6,14 +6,12 @@
 <meta name="theme-color" content="#090e1e">
 <title>Rift — Командный бой и дуэли</title>
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 52 52'%3E%3Crect width='52' height='52' rx='8' fill='%2309151f'/%3E%3Cpath transform='translate(5 6)' fill='%2365f4d0' d='M1 1H32L41 10 29 22H18L30 10H10zM1 7l10 10v12L1 39zM15 25h13l13 13H28Z'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="./rift-5a23a10bfcb4f925.css">
-<link rel="modulepreload" href="./rift-5570de8c97fe6a9e.js">
+<link rel="stylesheet" href="./rift-c3590869ba18a423.css">
+<link rel="modulepreload" href="./rift-a42e69f71ec9baa7.js">
 <link rel="modulepreload" href="./effects-7146de44146bf0b8.js">
 <link rel="preload" as="fetch" crossorigin href="./kit/vandal-48f35e80e1e25b76.bin">
 <link rel="preload" as="fetch" crossorigin href="./kit/bulldog-72a7df9c969180cc.bin">
 <link rel="preload" as="fetch" crossorigin href="./kit/operator-abca82e143fb9174.bin">
-<link rel="preload" as="fetch" crossorigin href="./kit/wingman-62299610720b8643.bin">
-<link rel="preload" as="fetch" crossorigin href="./kit/karambit-614dc0ba5cd8f151.bin">
 <link rel="preload" as="fetch" crossorigin href="./kit/ghost-9cbb87477e643619.bin">
 <link rel="preload" as="fetch" crossorigin href="./kit/neon-4249478012f62ed1.bin">
 </head>
@@ -273,7 +271,6 @@
     <div id="weaponName" aria-label="Оружие">
       <div id="gun1"><b class="silhouette"></b><kbd data-binding="Digit1">1</kbd></div>
       <div id="gun2"><b class="silhouette"></b><kbd data-binding="Digit2">2</kbd></div>
-      <div id="gun3"><b class="silhouette"></b><kbd data-binding="Digit3">3</kbd></div>
       <span id="activeGun"></span>
     </div>
 
@@ -290,7 +287,7 @@
     </div>
     <div id="lowAmmo" hidden><kbd data-binding="KeyR">R</kbd><span>Перезарядить</span></div>
     <div id="emptyWeapon" hidden>Нет патронов
-      <kbd data-binding="Digit1">1</kbd><kbd data-binding="Digit2">2</kbd><kbd data-binding="Digit3">3</kbd>
+      <kbd data-binding="Digit1">1</kbd><kbd data-binding="Digit2">2</kbd><kbd data-binding="KeyG">G</kbd>
       <span id="fallbackName"></span>
     </div>
     <table id="recap" hidden>
@@ -372,5 +369,5 @@
 </dialog>
 <div id="toast" role="status"></div>
 
-<script type="module" src="./rift-5570de8c97fe6a9e.js"></script>
+<script type="module" src="./rift-a42e69f71ec9baa7.js"></script>
 </body></html>
